@@ -1,4 +1,3 @@
-# Compiling AreaShop
 AreaShop is a Maven project with a couple of modules (these modules are to support multiple versions of the dependencies). If you are familiar with Maven then you should be able to build AreaShop easily.
 
 #### Cloning the repository
