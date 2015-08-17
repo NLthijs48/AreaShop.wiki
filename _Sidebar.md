@@ -1,5 +1,5 @@
-#### AreaShop usage
+#### Usage:
 * todo
 
-#### AreaShop development
+#### Development:
 * [Compiling](https://github.com/NLthijs48/AreaShop/wiki/Compiling-AreaShop)
