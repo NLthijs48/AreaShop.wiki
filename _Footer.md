@@ -1,2 +1,2 @@
 #### Questions
-If you have any questions about how to use AreaShop or how to change the code of AreaShop then feel free to message me. You can reach me through [Spigot](http://www.spigotmc.org/members/nlthijs48.15658/) or [BukkitDev](http://dev.bukkit.org/profiles/NLThijs48/).
+If you have any questions about how to use AreaShop or how to change the code of AreaShop then feel free to message me. You can [create a ticket](https://github.com/NLthijs48/AreaShop/issues/new) or message me through [Spigot](http://www.spigotmc.org/members/nlthijs48.15658/) or [BukkitDev](http://dev.bukkit.org/profiles/NLThijs48/).
