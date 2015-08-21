@@ -1,7 +1,7 @@
 Below is an overview of the (Maven) modules, packages and classes that can be found in the code structure of AreaShop. The modules are used to support different versions of dependencies with just 1 jar file. The descriptions below should give you a good idea about the structure of AreaShop.
 
 ## AreaShop module
-**The module with all the core code of AreaShop, and also the default config and language files.**
+**Contains all the core code of AreaShop, and also the default config and language files.**
 - **nl.evolutioncoding.areashop**: General classes
 	- **AreaShop.java**: Base class of the plugin, handles the startup and shutdown sequence, registers tasks, has useful methods to get dependancies or send messages and also contains a lot of constants.
 	- **Metrics.java**: Class from MCStats, used to send some anonymous statistics to see how many people use the plugin. Check the results [here](http://mcstats.org/plugin/AreaShop).
@@ -32,3 +32,31 @@ Below is an overview of the (Maven) modules, packages and classes that can be fo
 	- **BuyRegion.java**: Class for buy regions, inherits everything from GeneralRegion. Adds a price to the region and adds an owner. Has methods to buy/sell the region.
 	- **RentRegion.java**: Class for rental regions, inherits everything from GeneralRegion. Adds a price, duration and owner to the region. Has methods to rent/unrent the region (for extending simply rent again).
 	- **RegionGroup.java**: A regiongroup which can be used to apply certain settings to with the config system. Has a list of regions that belong to it. Has methods to get settings, but these are normally not used (getting settings in a region already takes it from the region, a group or from default.yml).
+
+## Interfaces module
+**Contains interfaces used by the core AreaShop module, these interfaces are implemented by the modules named after dependencies.**
+- **nl.evolutioncoding.areashop.interfaces**:
+	- **AreaShopInterface.java**: Interface for general methods required for the implementations of the dependency modules.
+	- **GeneralRegionInterface.java**: Interface for the methods of the GeneralRegion class required for the implementations of the dependency modules.
+	- **WorldEditInterface.java**: Interface for the WorldEdit methods that need a different implementation for different versions (saving regions to schematic files and restoring them).
+	- **WorldGuardInterface.java**: Interface for the WorldGuard methods that need a different implementation for different versions (setting owners/members, checking for owners/members, getting regions at a certain location).
+
+## WorldEdit 5 module
+**Contains the implementation of the WorldEditInterface for WorldEdit 5.**
+- **nl.evolutioncoding.areashop.handlers**:
+	- **WorldEditHandler5.java**: Implementation for WorldEdit 5
+
+## WorldEdit 6 module
+**Contains the implementation of the WorldEditInterface for WorldEdit 6.**
+- **nl.evolutioncoding.areashop.handlers**:
+	- **WorldEditHandler5.java**: Implementation for WorldEdit 6
+
+## WorldGuard 5 module
+**Contains the implementation of the WorldGuardInterface for WorldGuard 5.**
+- **nl.evolutioncoding.areashop.handlers**:
+	- **WorldGuardHandler5.java**: Implementation for WorldGuard 5
+
+## WorldGuard 6 module
+**Contains the implementation of the WorldGuardInterface for WorldGuard 6.**
+- **nl.evolutioncoding.areashop.handlers**:
+	- **WorldGuardHandler6.java**: Implementation for WorldGuard 6
