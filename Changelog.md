@@ -1,4 +1,3 @@
-
 ## AreaShop V2.2.0
 * Change to a module based Maven project to support dependencies with multiple versions:
 	* 1 .jar file for AreaShop, no different files for certain dependencies anymore.
@@ -54,7 +53,7 @@
 * Added name change detection on login of the player (checks if the players name matches the saved name for the regions that are owned by the players, works because getting regions happens with the UUID) and if it changed it will update the region flags and signs.
 * Changed that now all region flags and signs will be updated when starting the server, that way users don`t think that something does not work simply because the region is not updated. This can be turned off by setting `updateRegionsOnStartup` to false in the config (updating the region happens slowly so it should not cause any noticeable lag).
 * Removed the `/as updaterents` and `/as updatebuys` commands, became redundant because `/as reload` also updates all regions now so that can be used instead.
-* Fixed translation of color codes for greeting/farewell messages for WorldGuard 6.0+ users (this problem was caused by an unintended breaking change by WorldGuard, check [[http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/tickets/26-color-issue/|this ticket]] for details).
+* Fixed translation of color codes for greeting/farewell messages for WorldGuard 6.0+ users (this problem was caused by an unintended breaking change by WorldGuard, check [this ticket](http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/tickets/26-color-issue/) for details).
 
 ***
 
@@ -79,7 +78,7 @@
 * --Restored compatibility with WorldGuard 5.9 (WorldGuard 6.0+ is still recommended because that one properly supports UUID`s, so 5.9 would cause problems with name changing) and WorldEdit 5.6.3 (could probably already be used with previous AreaShop versions)-- Broken in this version, fixed in V2.1.3 by releasing 2 jar files.
 * The French language file has been corrected at some points.
 * The German language file has been completed and corrected at some points
-* The Polish language file has been improved slightly, but is not 100% complete yet (can you help translating? Check [[http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/pages/schematics-languages/#w-option-2|this page]])
+* The Polish language file has been improved slightly, but is not 100% complete yet (can you help translating? Check [this page](http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/pages/schematics-languages/#w-option-2))
 
 ***
 
@@ -89,7 +88,7 @@
 * Fixed a bug that cause the "conversion to a new version of the file format starts, could take some time" message to always appear after reload/restart of the server. It would not actually do anything to the files, but would print the message.
 * Fixed the unnecessary saving of the groups.yml file, if loaded from disk it would automatically mark the file as changed, causing it to save at the next iteration of the save task.
 * Fixed a bug that caused the region flags and signs to update for each member that is added (this is unnecessary when loading the groups from disk, commands still update signs etc properly). Now it will update after all the members of a group are added, and this update is spread over multiple ticks like the `/as updaterents` command
-* Updated the French language file to the latest version that is made at [[https://www.transifex.com/projects/p/areashop/|Transifex]], it has been fully updated by Yaelknown.
+* Updated the French language file to the latest version that is made at [Transifex](https://www.transifex.com/projects/p/areashop/), it has been fully updated by Yaelknown.
 
 ***
 
@@ -111,7 +110,7 @@ These are almost all things that could show there, some lines will not show up w
 * The `areashop.setteleportoutsideregion` permission now works correctly
 * Added a setting to specify the maximum time a rent region can be rented in advance: `maxRentTime` in default.yml. This prevents players from renting a region a year in advance, instead they have to extend their rent every now and then.
 * Added `areashop.teleportsignall` permission to teleport to signs of region you do not own (default for OPs)
-* If a language string contains tags other then %0%, %1%, %2% etc, then all tags for regions can be used (check the config.yml file on the [[http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/pages/the-config-system/|Config Sytem]] page to see all available tags)
+* If a language string contains tags other then %0%, %1%, %2% etc, then all tags for regions can be used (check the config.yml file on the [Config System](http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/pages/the-config-system/) page to see all available tags)
 * All places where tags can be used, now also language strings can be inserted. Use %lang:<key>%, where <key> is the part before the colon in the language file. All tags that are available in the original string will be available in the inserted language string.
 * The default commands that are executed by clicking on signs now use the full `/areashop` instead of `/as` to prevent collisions with commands of other plugins.
 * The number of digits behind the decimal point of prices can be changed with the `fractionalNumbers` setting in config.yml, the setting `hideEmptyFractionalPart` determines if the `.0` part of a number should be hidden or not. Default settings produce numbers like this: `$10`, `$5,50`, `$3.45`.
@@ -139,7 +138,7 @@ These are almost all things that could show there, some lines will not show up w
 * Adds compatibility with WorldGuard 6, but does not work with WorldGuard 5 anymore
 * Fixes a bug with upgrading from a lower version. With V2.0.0 and V2.0.1 it could happen that the plugin does not update correctly from a lower version, the config.yml would not be moved to the `#old` folder preventing AreaShop to generate a new config. Then the plugin would load the old config and deny users to rent/buy regions because the limits are set incorrectly.
 * Fixes the incompatibility of UTF-8 characters with the language files, now characters like é, ê, etc. will show up correctly in-game.
-* Adds a fully updated French language file to the plugin, thanks BlaZingHope for translating, check [[http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/tickets/5-language-add-a-language/|the ticket]].
+* Adds a fully updated French language file to the plugin, thanks BlaZingHope for translating, check [the ticket](http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/tickets/5-language-add-a-language/).
 
 ***
 
@@ -152,7 +151,7 @@ These are almost all things that could show there, some lines will not show up w
 ***
 
 ##AreaShop V2.0.0##
-####= WARNING ####=
+#### WARNING
 Before updating to this version of the plugin make a backup of all worlds that contain regions registered in this plugin!
 After updating from a previous version the old config.yml will be placed in the folder `#old` because the config changed 
 a lot, you can copy the old settings to the new config, just put them in the right position. In the `#old` folder are also
@@ -227,7 +226,7 @@ just add them to the file, to for example set the price for a group with buy reg
 ## AreaShop V1.2.0
 * Fixed a bug with accessing the Vault api to early (plugin does not load in rare cases)
 * Added option to set `moneyCharacterAfter`, instead of $10 you can create something like `10 gold` now.
-* Added statistics, using Metrics, can be disabled in the config (check [[http://mcstats.org/|http://mcstats.org/]])
+* Added statistics, using Metrics, can be disabled in the config (check http://mcstats.org/|http://mcstats.org/)
 * Added commands to change the price of buy and rent regions. `/as rentprice` and `/as buyprice`
 * Added command to change the duration of a rent region. `/as rentduration`
 * Added config option to change the timeformat that is used on the signs and in the chat
