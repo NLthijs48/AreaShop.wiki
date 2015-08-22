@@ -1,5 +1,5 @@
 #### Usage:
-* todo
+* [Commands & Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-&-Permissions)
 
 #### Development:
 * [Compiling](https://github.com/NLthijs48/AreaShop/wiki/Compiling-AreaShop)
