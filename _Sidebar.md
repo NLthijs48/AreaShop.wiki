@@ -1,5 +1,6 @@
 #### Usage:
 * [Commands & Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-&-Permissions)
+* [Region blocks save/restore](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
 
 #### Development:
