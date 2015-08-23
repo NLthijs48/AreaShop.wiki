@@ -1,4 +1,4 @@
-Do you have a big error in your console or log file about AreaShop? Check the things below to see if you can solve it quickly. The first thing you have to do is reading the startup log of your server, check for any messages starting with [AreaShop]. The plugin possibly indicates what is wrong, below some common messages can be found.
+Do you have a big error in your console or log file about AreaShop? Check the things below to see if you can solve it quickly. The first thing you have to do is reading the startup log of your server, check for any messages starting with `[AreaShop]`. The plugin possibly indicates what is wrong, below some common messages can be found.
 
 ##### AreaShop message: `WorldGuard plugin is not present or has not loaded correctly`
 You have not installed WorldGuard or WorldGuard has errors when starting, install WorldGuard or fix the errors it has. Check if the WorldGuard version you use is appropriate for your Bukkit/Spigot version.
