@@ -4,7 +4,7 @@
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
 * Common use cases:
   * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
-  * [Language change](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
+  * [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
 
 #### Development:
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
