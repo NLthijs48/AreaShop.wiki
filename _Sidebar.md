@@ -1,4 +1,4 @@
-#### Usage & configuring:
+#### Usage and configuring:
 * [Download (releases)](https://github.com/NLthijs48/AreaShop/releases)
 * [Commands & Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-&-Permissions)
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
