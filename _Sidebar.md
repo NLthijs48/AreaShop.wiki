@@ -5,6 +5,8 @@
 * Common use cases:
   * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
   * [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
+* Troubleshooting:
+  * [Common errors](https://github.com/NLthijs48/AreaShop/wiki/Common-errors)
 
 #### Development:
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
