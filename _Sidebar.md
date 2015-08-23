@@ -1,6 +1,6 @@
 #### Usage and configuring:
 * [Download (releases)](https://github.com/NLthijs48/AreaShop/releases)
-* [Commands & Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-&-Permissions)
+* [Commands and Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-and-Permissions)
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
 * Common use cases:
   * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
