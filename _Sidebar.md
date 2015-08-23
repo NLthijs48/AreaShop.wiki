@@ -2,8 +2,9 @@
 * [Download (releases)](https://github.com/NLthijs48/AreaShop/releases)
 * [Commands & Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-&-Permissions)
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
-* [Region blocks save/restore](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
-* [Language support](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
+* Common use cases:
+  * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
+  * [Languages](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
 
 #### Development:
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
