@@ -6,6 +6,7 @@
 #### Common use cases:
 * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
 * [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
+* [Limitgroups (setup how many regions players can rent/buy)](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples)
 
 #### Troubleshooting:
 * [Frequently Asked Questions](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions)
