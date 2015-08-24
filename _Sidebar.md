@@ -3,7 +3,7 @@
 * [Commands and Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-and-Permissions)
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
 
-#### Common use cases:
+#### Advanced features:
 * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
 * [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
 * [Limitgroups (setup how many regions players can rent/buy)](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples)
