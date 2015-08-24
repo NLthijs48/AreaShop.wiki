@@ -2,6 +2,7 @@
 * [Download (releases)](https://github.com/NLthijs48/AreaShop/releases)
 * [Commands and Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-and-Permissions)
 * [Basic regions setup](https://github.com/NLthijs48/AreaShop/wiki/Basic-regions-setup)
+* [Advanced regions setup](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup)
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
 
 #### Advanced features:
