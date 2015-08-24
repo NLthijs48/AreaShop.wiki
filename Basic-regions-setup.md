@@ -10,10 +10,10 @@ replaced by the name you want the region to have. Now you have two options:
 
 Line # | Content | Explanation
 -------|---------|------------
-Line 1 | `[rent]` | Static text to identify this as a renting sign (can be changed in the config)
-Line 2 | regionname or empt | The name of the region the players can rent here, can be left empty if the sign is inside the region, then the plugin will find the name
-Line 3 | timeformat or empty | Optional: The length of renting this region, number[space]identifier, `1 day` for example, check possible identifiers in the table below (identifiers can be changed in the config)
-Line 4 | money or empty | Optional: Amount of money they need to pay for 1 length of the timeformat (use a dot and not a comma if you want decimals)
+Line1 | `[rent]` | Static text to identify this as a renting sign (can be changed in the config)
+Line2 | regionname or empt | The name of the region the players can rent here, can be left empty if the sign is inside the region, then the plugin will find the name
+Line3 | timeformat or empty | Optional: The length of renting this region, number[space]identifier, `1 day` for example, check possible identifiers in the table below (identifiers can be changed in the config)
+Line4 | money or empty | Optional: Amount of money they need to pay for 1 length of the timeformat (use a dot and not a comma if you want decimals)
 
 **Left:** Sign as you type it in Minecraft
 
@@ -59,10 +59,10 @@ replaced by the name you want the region to have. Now you have two options:
 
 Line # | Content | Explanation
 -------|---------|------------
-Line 1 | `[buy]` | Static text to identify this as a buying sign (can be changed in the config)
-Line 2 | regionname or empty | The name of the region the players can buy here, can be left empty if the sign is inside the region, then the plugin will find the name
-Line 3 | money or empty | Optional: Amount of money they need to pay for 1 length of the timeformat (use a dot and not a comma if you want decimals)
-Line 4 | - | This line does not need to contain anything
+Line1 | `[buy]` | Static text to identify this as a buying sign (can be changed in the config)
+Line2 | regionname or empty | The name of the region the players can buy here, can be left empty if the sign is inside the region, then the plugin will find the name
+Line3 | money or empty | Optional: Amount of money they need to pay for 1 length of the timeformat (use a dot and not a comma if you want decimals)
+Line4 | - | This line does not need to contain anything
 
 **Left:** Sign as you type it in Minecraft
 
@@ -89,7 +89,7 @@ There are three ways to add signs to already existing regions:
 
 Line # | Content | Explanation
 -------|---------|------------
-Line 1 | `[as]` | Static text to identify this as a AreaShop sign (can be changed in the config)
-Line 2 | regionname or empty | The name of the region where the sign should connect to, can be left empty if the sign is inside the region, then the plugin will find the name
-Line 3 | sign profile or empty | Optional: The profile to use for the sign (check 'signProfiles' in config.yml)
-Line 4 | - | This line does not need to contain anything
+Line1 | `[as]` | Static text to identify this as a AreaShop sign (can be changed in the config)
+Line2 | regionname or empty | The name of the region where the sign should connect to, can be left empty if the sign is inside the region, then the plugin will find the name
+Line3 | sign profile or empty | Optional: The profile to use for the sign (check 'signProfiles' in config.yml)
+Line4 | - | This line does not need to contain anything
