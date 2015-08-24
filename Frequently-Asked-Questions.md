@@ -1,3 +1,14 @@
+**Quick select:**
+* [How to disable the greeting messages that AreaShop regions have?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-to-disable-the-greeting-messages-that-areashop-regions-have)
+* [Why can't the buyer/renter of the region build inside of it?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#why-cant-the-buyerrenter-of-the-region-build-inside-of-it)
+* [How can I set the buyer/renter as owner of a region instead of member?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-set-the-buyerrenter-as-owner-of-a-region-instead-of-member)
+* [How to setup different limits for different players groups and worlds? (how many regions each player can buy)](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-to-setup-different-limits-for-different-players-groups-and-worlds-how-many-regions-each-player-can-buy)
+* [What happens when a player changes his name?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#what-happens-when-a-player-changes-his-name)
+* [How to prevent players from opening chests in regions that other players bought/rented?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-to-prevent-players-from-opening-chests-in-regions-that-other-players-boughtrented)
+* [How can I use items as currency to pay for regions of AreaShop?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-use-items-as-currency-to-pay-for-regions-of-areashop)
+
+***
+
 #### How to disable the greeting messages that AreaShop regions have?
 If you don't want the greetings then you can disable them like this: 
 * Open the config.yml file that is inside the AreaShop folder
