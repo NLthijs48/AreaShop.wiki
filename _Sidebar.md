@@ -1,13 +1,15 @@
-#### Usage and configuring:
+#### Usage and configuration:
 * [Download (releases)](https://github.com/NLthijs48/AreaShop/releases)
 * [Commands and Permissions](https://github.com/NLthijs48/AreaShop/wiki/Commands-and-Permissions)
 * [Configuration files](https://github.com/NLthijs48/AreaShop/wiki/The-config-system)
-* **Common use cases:**
-  * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
-  * [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
-* **Troubleshooting:**
-  * [Frequently Asked Questions](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions)
-  * [Common errors](https://github.com/NLthijs48/AreaShop/wiki/Common-errors)
+
+#### Common use cases:
+* [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
+* [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
+
+#### Troubleshooting:
+* [Frequently Asked Questions](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions)
+* [Common errors](https://github.com/NLthijs48/AreaShop/wiki/Common-errors)
 
 #### Development:
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
