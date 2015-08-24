@@ -6,6 +6,7 @@
   * [Save/restore region blocks](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore)
   * [Change the language](https://github.com/NLthijs48/AreaShop/wiki/Language-support)
 * **Troubleshooting:**
+  * [Frequently Asked Questions](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions)
   * [Common errors](https://github.com/NLthijs48/AreaShop/wiki/Common-errors)
 
 #### Development:
