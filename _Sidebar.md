@@ -18,3 +18,5 @@
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
 * [Compiling](https://github.com/NLthijs48/AreaShop/wiki/Compiling-AreaShop)
 * [Modules, packages and classes overview](https://github.com/NLthijs48/AreaShop/wiki/Modules,-packages-and-classes-overview)
+
+![AreaShop icon](https://cloud.githubusercontent.com/assets/6951068/9451990/35c18e1e-4ab2-11e5-96ff-e68e93ab6f0b.png)
