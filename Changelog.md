@@ -13,7 +13,7 @@
         * `<rent|buy>` The type of the region
         * `[group]` A group to add the created regions to
         * The regions will be created in the direction you are facing
-	* Don`t be afraid to create 100+ regions with this command, it will do a certain number per tick, and therefore not lag/crash the server.
+	* Don't be afraid to create 100+ regions with this command, it will do a certain number per tick, and therefore not lag/crash the server.
 	* Setting `stackRegionNumberLength` to config.yml to indicate how long the numbers appended to the base region name should at least be (generate names like this: `region-001`, `region-014`, `region-4567`).
 * Make region loading non-descructive:
   Regions will never be removed again by AreaShop itself. If the world or WorldGuard region is missing that is required for the functions of the region then it will simply say so in the console. This will make sure that regions are not removed when you have trouble loading your world or your WorldGuard regions.
@@ -48,7 +48,7 @@
 * Added a Chinese (Taiwan) language file
 * Added a blacklist option in the config to block certain regions from being added to AreaShop (you can provide a list of region names with regular expressions) by default only `_global_` is on the list. Regular expressions make it possible to for example block all regions with a certain pattern.
 * Added a setting `findTeleportToSign` to change if `/as find` should teleport you to the first sign of the region or to the `/as settp` spot (with fallback to the middle of the region).
-* Fixed a small bug that would cause you to get teleported to the fallback spot instead of the `/as settp` one when you try to teleport to a sign but don`t have permission for it (AreaShop changes your request to a non-sign teleport if you do have permission for that in that case)
+* Fixed a small bug that would cause you to get teleported to the fallback spot instead of the `/as settp` one when you try to teleport to a sign but don't have permission for it (AreaShop changes your request to a non-sign teleport if you do have permission for that in that case)
 * Added an extra option to `/as info` to list all regions that do not have a group, use `/as info nogroup`.
 * Added name change detection on login of the player (checks if the players name matches the saved name for the regions that are owned by the players, works because getting regions happens with the UUID) and if it changed it will update the region flags and signs.
 * Changed that now all region flags and signs will be updated when starting the server, that way users don't think that something does not work simply because the region is not updated. This can be turned off by setting `updateRegionsOnStartup` to false in the config (updating the region happens slowly so it should not cause any noticeable lag).
@@ -97,7 +97,7 @@
 * Changed the `/as info region` command to show more relevant information:
 ![New /as info layout](https://camo.githubusercontent.com/955823568bd47790d56f50ed0c24af8f65640356/687474703a2f2f6465762e62756b6b69742e6f72672f6d656469612f696d616765732f37392f3534372f53637265656e73686f745f312e706e67)
 
-	These are almost all things that could show there, some lines will not show up when based on config options (extending, in advance renting, restoring), some don`t show up if empty (friends, signs) and some don`t show up based on permissions (groups, teleport location, restoring).
+	These are almost all things that could show there, some lines will not show up when based on config options (extending, in advance renting, restoring), some don't show up if empty (friends, signs) and some don't show up based on permissions (groups, teleport location, restoring).
 * Adding friends to your region is now possible with `/as addfriend <player> [region]` (delete with `/as delfriend <player> [region]`), by default these players will also be added as member of the region, this can however be changed in the `flagProfiles` section of config.yml. By default friends can also teleport to the regions they are added to, deny permission `areashop.teleportfriend` to stop this.
 * Automatic unrenting for players that are inactive for a certain period of time (`inactiveTimeUntilUnrent` and `inactiveTimeUntilSell` in default.yml, so this can also be changed for groups of regions or individual ones) OPs are excluded by default, those regions will not be unrented/sold.
 * Added a argument to `/as find` to specify a group, it will only search for regions in that group if specified. Could be useful to create command signs and let players automatically get a region that is at a certain place.
@@ -160,7 +160,7 @@ the necessary files to revert back to version 1.X of AreaShop.
 
 #### Feature changes
 Note: sections in the config ending with `Profile` can be assigned to region with the inheritance system. You can create new profiles by copying an existing one and changing the values.
-Parts you don`t need can usually be left out.
+Parts you don't need can usually be left out.
 * Adds a permission to set the teleport location outside the WorldGuard region: areashop.setteleportoutsideregion (given to OPs by default)
 * If you remove a rent or buy region all the flags of the WorldGuard region will be reset
 * Adds extra checks for teleportation, now also check blocks around you so now a 3x3x4 shape will be checked for danger
@@ -180,7 +180,7 @@ Parts you don`t need can usually be left out.
 * Adds color and format support to greeting and farewell messages (use the normal bukkit formatting codes)
 * Adds a command to find an available rent/buy with an optional maximumprice (with no maxprice your balance will be used as max), /as find <buy|rent> [maxprice]
 * Adds extra optional parameter `sign` to `as tp`, with that parameter you will teleport to the (first) sign instead of the region
-* With a lot of player command you don`t have to specify a region anymore, just stand in the region and the plugin will detect it
+* With a lot of player command you don't have to specify a region anymore, just stand in the region and the plugin will detect it
 * Merges commands `as rentrestore` and `as buyrestore` into `as setrestore`
 * Merges commands `as buyprice` and `as rentprice` into `as setprice` 
 * Adds `as groupadd` command to add regions to groups. Rents and buys can be mixed, region can be specified or taken from your WorldEdit selection (adds them all), group will be created if it has no members yet
