@@ -193,7 +193,7 @@ Parts you don't need can usually be left out.
 * Adds `as delsign` command to delete the sign you are looking at from the region it belongs to
 * Adds `as schemevent` command to manually trigger a schematic event
 
-####=The new config system
+#### The new config system
 The config system has drastically changed and an inheritance system has been added to support global, group and individual settings.
 Now the config only contains global settings and profiles, these profiles can be assigned with the inheritance system.
 A file called `default.yml` will appear, this file contains all settings that can be changed globally, in a group or in a individual region.
