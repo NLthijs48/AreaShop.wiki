@@ -8,6 +8,7 @@
 * [How can I use items as currency to pay for regions of AreaShop?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-use-items-as-currency-to-pay-for-regions-of-areashop)
 * [How do I require players to confirm that they want to rent/unrent/buy/sell their region?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-require-players-to-confirm-that-they-want-to-rentunrentbuysell-their-region)
 * [How can I set a delay for the teleporting commands (`/as tp`, `/as find`)?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-set-a-delay-for-the-teleporting-commands-as-tp-as-find)
+* [How can I let signs show the time left instead of the end time of a rental?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-let-signs-show-the-time-left-instead-of-the-end-time-of-a-rental)
 
 ***
 
@@ -149,3 +150,6 @@ To generate the correct `tellraw` messages with a site like [Tellraw Generator](
 
 #### How can I set a delay for the teleporting commands (`/as tp`, `/as find`)?
 You can use a plugin like [BoosCooldowns](http://dev.bukkit.org/bukkit-plugins/booscooldowns/) to set warmup and cooldows for commands. Check [Issue #60](https://github.com/NLthijs48/AreaShop/issues/60) for reasons I'm not implementing adding this to AreaShop itself.
+
+#### How can I let signs show the time left instead of the end time of a rental?
+In the `signProfiles` section of `config.yml` you can change the `%untilshort%` variable to a `%timeleft%` (you can find it in the `rented` sign state) variable to show the time that is left instead of the end time. This will help to prevent confusion because of time zones being different for the player and the server. 
