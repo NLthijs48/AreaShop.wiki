@@ -41,7 +41,14 @@ Then look into the direction where the rest of the shops should be, and use the 
 Now use the `/as stack` command to create all the regions of the type that you are doing. To check your actions apart from the confirmation messages, you can use `/as info all` to list all the regions, and `/as groupinfo <groupname>` to list all regions in a particular group.
 
 ## Add signs to the regions
-It is likely that you want to have a sign displaying the status of the region, although it is not necessary (players could use `/as find` in combination with `/as buy` to find and buy regions). If you want signs then first get a sign at the place in each region where you want it, I recommend using `//stack` from WorldEdit for this. Then use `/as linksigns` to get into sign linking mode. Now you can left click to select a sign (max 100 blocks away in the direction of your cursor, it does not have to be in build range), then right click to select a region (the line of your cross hair should intersect the region within 100 blocks). If you have selected a sign an region then they will be linked directly, the sign should now display information about the region (don't worry about the layout of the sign just yet, this can easily be edited later). After selecting a sign and region you can immediately select another pair of them, continue until all of them are linked.
+It is likely that you want to have a sign displaying the status of the region, although it is not necessary (players could use `/as find` in combination with `/as buy` to find and buy regions). If you want signs then follow the steps below:
+
+1. Get a sign at the place in each region where you want it, I recommend using `//stack` from WorldEdit for this.
+2. Use the `/as linksigns` command to get into sign linking mode.
+3. Left click to select a sign (max 100 blocks away in the direction of your cursor, it does not have to be in build range)
+4. Right click to select a region (the line of your cross hair should intersect the region within 100 blocks).
+5. If you have selected a sign an region then they will be linked directly, the sign should now display information about the region (don't worry about the layout of the sign just yet, this can easily be edited later).
+6. Go back to step 3., after selecting a sign and region you can immediately select another pair of them, continue until all of them are linked.
 
 ## Edit regions settings per group
 Now all the regions are added, and optionally signs have been linked, but you still need to set all the properties of the regions. Use the following steps to setup your region settings:
@@ -50,7 +57,6 @@ Now all the regions are added, and optionally signs have been linked, but you st
 2. Open the `groups.yml` file and the `default.yml` file.
 3. In `groups.yml` find the group that you just created, it should list all the regions that you have added.
 4. Below a group name you can use all the settings that `default.yml` offers, check [this page](https://github.com/NLthijs48/AreaShop/wiki/The-config-system#groupsyml-example) for where to add them. You only need to add settings that you actually want to change, the others will still be taken from the `default.yml` file. For example you probably want to change the price, so you add the price:
-
 ```
 survival-shops:
   name: Survival-Shops
@@ -59,8 +65,24 @@ survival-shops:
     price: 123.45
   regions:
   - shop-001
-  - shop-00
-  - shop-00
-  - shop-00
-  - shop-00
+  - shop-002
+  - shop-003
+  - shop-004
+  - shop-005
+  - shop-006
+  - shop-007
 ```
+If you want to have a special sign display for this group of regions, you could create a new `signProfile` in `config.yml` (in section `signProfiles`copy the default one, change the name, change the layout) and then assign it within the `groups.yml` file to a group.
+
+Now save your edited config files and use `/as reload` to use them in AreaShop, did you change something ingame? Then save a backup of your `groups.yml` file because otherwise it will be overwritten. Changes should be visible ingame immediately.
+
+## Next steps
+Things that you might want to do next:
+
+* Follow this guide again to create another group of regions.
+* [Change the language of the plugin or edit the messages](https://github.com/NLthijs48/AreaShop/wiki/Language-support).
+* [Setup saving and restoring of all block in the region](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore).
+* [Setup how many regions each player can buy/rent](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples).
+* Change the WorldGuard region flags to exactly what you want: Change the `flagProfiles` section in the `config.yml` file.
+* [Ask a support question](https://github.com/NLthijs48/AreaShop/issues/new?body=Indicate%20the%20steps%20you%20did%20while%20encountering%20the%20problem,%20the%20expected%20outcome,%20and%20the%20actual%20outcome.%20Provide%20links%20to%20your%20config.yml,%20default.yml%20and%20groups.yml%20files%20(use%20pastebin.com%20or%20similar).%20Also%20provide%20a%20full%20startup%20log%20of%20your%20server%20(this%20indicates%20the%20plugin%20versions%20used).&labels=Support).
+* [Review AreaShop on Spigot resources :+1:](https://www.spigotmc.org/resources/areashop.2991/)
