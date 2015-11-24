@@ -148,7 +148,7 @@ Use bulk sign linking mode, after entering this you can left click to select a s
 * areashop.setlandlord (op)
 
 #### `/as stack <amount> <gap> <name> <rent|buy> [group]`
-Easily create a lot of regions, and add them to AreaShop. Inspired by the stack command of WorldEdit.
+Easily create a lot of regions, and add them to AreaShop. Inspired by the stack command of WorldEdit. First make a selection with WorldEdit of the area you want to add to AreaShop, then look in the direction that you want more of these regions, then use the command. The selected area will be added as a WorldGuard region and then added to AreaShop, after that it will create `<amount>` regions in the direction that you are looking at with `<gap>` blocks in between. The regions will have be called `<name>` plus a number (counting upwards from 001).
 * `<amount>` Number of regions that will be created
 * `<gap>` Blocks distance between the regions
 * `<name>` Name of the regions (number will be behind it)
