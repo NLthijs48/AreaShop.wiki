@@ -1,11 +1,10 @@
-## Introduction
 This guide is written to make sure that you can setup the regions you want to use with AreaShop is quickly and efficiently as possible. Below is an overview of what the steps are that we take to get it all ready.
 
-1. Making a plan
-2. Create WorldGuard regions, add to AreaShop
-3. Add signs to the regions
-4. Edit regions settings per group
-5. Next steps
+1. [Making a plan](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#making-a-plan).
+2. [Create WorldGuard regions, add to AreaShop](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#create-worldguard-regions-add-to-areashop).
+3. [Add signs to the regions](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#add-signs-to-the-regions).
+4. [Edit regions settings per group](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#edit-regions-settings-per-group).
+5. [Next steps](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#next-steps).
 
 Do you not understand a part of the guide? Please [send me a message](https://github.com/NLthijs48) or [create a ticket](https://github.com/NLthijs48/AreaShop/issues/new) and I'll help you and also fix the guide :).
 
