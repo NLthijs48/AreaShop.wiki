@@ -136,8 +136,12 @@ Add a sign to an existing region (look at the sign, max 100 blocks distance, reg
 * areashop.addsign (op)
 
 #### `/as delsign`
- Delete the sign you are looking at from the region it belongs to (max distance 100 blocks).
+Delete the sign you are looking at from the region it belongs to (max distance 100 blocks).
 * areashop.delsign (op)
+
+#### `/as linksigns`
+Use bulk sign linking mode, after entering this you can left click to select a sign (should be within 100 blocks straight in the direction of your cursor) and right click to select a region (also within 100 blocks). If you have selected a region and a sign, then these will be linked and you can select a region and sign again. Use the command again to exit the sign linking mode.
+* areashop.linksigns (op)
 
 #### `/as setlandlord <player> [region]`
  Set the landlord of a region, this player will get the revenue made by renting/buying.
