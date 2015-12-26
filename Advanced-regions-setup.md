@@ -3,7 +3,7 @@ This guide is written to make sure that you can setup the regions you want to us
 1. [Making a plan](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#making-a-plan).
 2. [Create WorldGuard regions, add to AreaShop](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#create-worldguard-regions-add-to-areashop).
 3. [Add signs to the regions](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#add-signs-to-the-regions).
-4. [Edit regions settings per group](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#edit-regions-settings-per-group).
+4. [Edit region settings per group](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#edit-regions-settings-per-group).
 5. [Next steps](https://github.com/NLthijs48/AreaShop/wiki/Advanced-regions-setup#next-steps).
 
 Do you not understand a part of the guide? Please [send me a message](https://github.com/NLthijs48) or [create a ticket](https://github.com/NLthijs48/AreaShop/issues/new) and I'll help you and also fix the guide :).
@@ -80,7 +80,7 @@ Things that you might want to do next:
 
 * Follow this guide again to create another group of regions.
 * [Change the language of the plugin or edit the messages](https://github.com/NLthijs48/AreaShop/wiki/Language-support).
-* [Setup saving and restoring of all block in the region](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore).
+* [Setup saving and restoring of all blocks in the region](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore).
 * [Setup how many regions each player can buy/rent](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples).
 * Change the WorldGuard region flags to exactly what you want: Change the `flagProfiles` section in the `config.yml` file.
 * [Ask a support question](https://github.com/NLthijs48/AreaShop/issues/new?body=Indicate%20the%20steps%20you%20did%20while%20encountering%20the%20problem,%20the%20expected%20outcome,%20and%20the%20actual%20outcome.%20Provide%20links%20to%20your%20config.yml,%20default.yml%20and%20groups.yml%20files%20(use%20pastebin.com%20or%20similar).%20Also%20provide%20a%20full%20startup%20log%20of%20your%20server%20(this%20indicates%20the%20plugin%20versions%20used).&labels=Support).
