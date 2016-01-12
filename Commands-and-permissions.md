@@ -118,11 +118,13 @@ Trigger a schematic event to manually restore/save the region from/to a schemati
 #### `/as add <rent, buy> [region] [world]`
 Add a WorldGuard region to AreaShop, if used from console a world needs to be specified, this permission also allows you to place signs for creating regions (if no region specified all regions in your WolrdEdit selection will be used).
 * areashop.createrent (op) - Only rent regions
-* areashop.createrent.member (false) - Add WorldGuard regions that you are member off to AreaShop as rent
-* areashop.createrent.owner (false) - Add WorldGuard regions that you are owner off to AreaShop as rent
+* areashop.createrent.member (false) - Add WorldGuard regions that you are member off to AreaShop as rent***
+* areashop.createrent.owner (false) - Add WorldGuard regions that you are owner off to AreaShop as rent***
 * areashop.createbuy (op) - Only buy regions
-* areashop.createbuy.member (false) - Add WorldGuard regions that you are member off to AreaShop as buy
-* areashop.createbuy.owner (false) - Add WorldGuard regions that you are owner off to AreaShop as buy
+* areashop.createbuy.member (false) - Add WorldGuard regions that you are member off to AreaShop as buy***
+* areashop.createbuy.owner (false) - Add WorldGuard regions that you are owner off to AreaShop as buy***
+
+*** = This permission will cause that the player is also added as landlord to the region if he does not have the general permission `areashop.createbuy` or `areashop.createrent`.
 
 #### `/as del [region] [world]`
 Remove a region from AreaShop (does not remove the WorldGuard region), if used from console a world needs to be specified (if no region specified all regions in your WolrdEdit selection will be used).
