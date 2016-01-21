@@ -133,7 +133,7 @@ limitGroups:
     buys: 0
     groups:
     - 'hallway-a'
-  block-hall-a
+  block-hall-a:
     total: 0
     rents: 0
     buys: 0
@@ -145,19 +145,19 @@ limitGroups:
     buys: 0
     groups:
     - 'hallway-b'
-  block-hall-b
+  block-hall-b:
     total: 0
     rents: 0
     buys: 0
     groups:
     - 'hallway-b'
-  allow-hall-c
+  allow-hall-c:
     total: 2
     rents: 2
     buys: 0
     groups:
     - 'hallway-c'
-  block-hall-c
+  block-hall-c:
     total: 0
     rents: 0
     buys: 0
