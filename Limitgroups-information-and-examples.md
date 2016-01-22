@@ -1,4 +1,6 @@
 ## General information
+I recommend first reading the bullet list below to get an idea about the system, after that go to the [Prison setup section](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples#prison-setup) if you are using it for prison, and otherwise follow the [Multiworld setup](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples#multiworld-setup), this explains the basic concepts and should adaptable to your situation.
+
 The general concept of the limitGroups section in the config:
 * Basically each limit group you create will set certain upper limits to how much regions a player can have for regions in that group. If you don't have a `groups:` or `worlds:` section then this limit is about all regions registered in AreaShop.
 * `limitgroups` are a different thing as regiongroups, the first one can be found in the config and force certain maximum number of region a player can rent/buy, and the regiongroups are to group regions so that you can apply certain settings to it (regiongroups are made by using the `/as groupadd <group> [region]` and `/as groupdel <group> [region]` commands, if you don't specify a region it will take all regions it can find in your WorldEdit selection, that way it is easier to add a lot of them) 
