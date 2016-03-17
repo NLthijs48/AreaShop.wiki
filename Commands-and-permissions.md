@@ -14,6 +14,8 @@ Rent a region or extend your existing rent (if no region specified then the regi
 #### `/as buy [region]`
 Buy a region (if no region specified then the region you stand in will be used, by default signs use this command when rightclicked, so this permission is also for that).
 * areashop.buy (true)
+* areashop.buynormal (true) - Can be negated to prevent players from buying non-resell mode regions
+* araashop.buyresell (true) - Can be negated to prevent players from buying resell mode regions
 
 #### `/as unrent [region]`
 Unrent a region that you have rented (the unused part of the renting period will be payed back, check config for more options, if no region specified then the region you stand in will be used).
