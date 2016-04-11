@@ -9,6 +9,7 @@
 * [How do I require players to confirm that they want to rent/unrent/buy/sell their region?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-require-players-to-confirm-that-they-want-to-rentunrentbuysell-their-region)
 * [How can I set a delay for the teleporting commands (`/as tp`, `/as find`)?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-set-a-delay-for-the-teleporting-commands-as-tp-as-find)
 * [How can I let signs show the time left instead of the end time of a rental?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-let-signs-show-the-time-left-instead-of-the-end-time-of-a-rental)
+* [How do I let a player automatically teleport to a region after he bought/rented it?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-let-a-player-automatically-teleport-to-a-region-after-he-boughtrented-it)
 
 ***
 
