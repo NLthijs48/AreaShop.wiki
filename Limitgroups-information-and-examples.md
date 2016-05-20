@@ -115,6 +115,11 @@ There are ranks A to C in a prison, players start with rank A. This setup assume
 
 This means that players can only rent cells in their own hallway, but when they rankup they might temporarily have a cell in the previous one (until it runs out, they should not be able to extend it).
 
+#### Explanation video made by [ArmyStich](https://www.youtube.com/channel/UCAeiubvN9A4tTCFSEnqXhjw)
+The video explains how to implement the prison setup as described in this section.
+<br/>
+[![Tutorial Video](https://cloud.githubusercontent.com/assets/6951068/15427861/3b17399e-1e98-11e6-9e2e-487d05941221.png)](https://www.youtube.com/watch?v=CCRyM6yMvbs)
+
 #### Groups setup
 Add all cells from hallway A to the group `hallway-a`:
 * Make a selection intersecting all shop regions.
