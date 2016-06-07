@@ -21,6 +21,7 @@
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
 * [Compiling](https://github.com/NLthijs48/AreaShop/wiki/Compiling-AreaShop)
 * [Modules, packages and classes overview](https://github.com/NLthijs48/AreaShop/wiki/Modules,-packages-and-classes-overview)
+* [Development builds](jenkins.wiefferink.me/job/AreaShop/)
 
 #### Connections:
 * [AreaShop in Spigot Resources](http://www.spigotmc.org/resources/areashop.2991/)
