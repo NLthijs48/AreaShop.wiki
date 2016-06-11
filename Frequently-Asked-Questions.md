@@ -10,6 +10,7 @@
 * [How can I set a delay for the teleporting commands (`/as tp`, `/as find`)?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-set-a-delay-for-the-teleporting-commands-as-tp-as-find)
 * [How can I let signs show the time left instead of the end time of a rental?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-let-signs-show-the-time-left-instead-of-the-end-time-of-a-rental)
 * [How do I let a player automatically teleport to a region after he bought/rented it?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-let-a-player-automatically-teleport-to-a-region-after-he-boughtrented-it)
+* [How do I add tax to a region?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-add-tax-to-a-buy-region)
 
 ***
 
