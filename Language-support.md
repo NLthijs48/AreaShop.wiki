@@ -18,6 +18,8 @@ The default project page lists the available languages and how far those are don
 
 In the bar on top you can select the `Untranslated` tab to only see the strings that still need a translation. The site also features a review system that is normally used if more then one user is translating, you currently don't have to do anything with that. If you have translated something you can also leave notes about it if you for example are not sure about the translation.
 
+**Note:** If you request a new language, please request the general version of the language instead of the country specific version, for example for Spanish you should request the `es` version but not the `es_MX` version (which is Mexico specific). Translating is already a lot of work, so lets not make specific versions for countries (if you have a good reason for it because there are major differences please contact me).
+
 #### Keeping track of common words
 There is also a feature called `Glossary`, this is sort of a dictionary for this plugin. You can add common words like `region` into this to get a consistent translation throughout the plugin (basically just to remember what kind of word you used for certain things).
 
