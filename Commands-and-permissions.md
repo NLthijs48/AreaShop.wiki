@@ -165,6 +165,7 @@ Don't be afraid to create 100+ regions with this command, it will do a certain n
 
 
 #### Other permissions
+* areashop.* (op) - Allows everything, like OP has by default
 * areashop.tabcomplete (op) - Allows you to tabcomplete all commands (also parts you don't have permission for, still can't execute without permission though)
 * areashop.limitbypass (op) - Allows you to bypass the limits for how many regions you can rent/buy at the same time
 * areashop.rentextendbypass (op) - Allows you to bypass the extend limit on rent regions
