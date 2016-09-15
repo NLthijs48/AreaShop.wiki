@@ -225,3 +225,18 @@ eventCommandProfiles:
       before:
       after:
 ```
+
+### Why is my custom profile not working? (flagProfile, signProfile, etc.)
+You probably did not assign the profile to a region or region group correctly. One thing to note is that names of profiles have nothing to do with region group names, they are not automatically linked. To set a profile for a region group you need to have something like this in your `groups.yml` file (the `general:` line and profile lines are important to add):
+
+```yaml
+mallshops:
+  name: mallShops
+  priority: 0
+  general:
+    flagProfile: aFlagProfileName
+    signProfile: aSignProfileName
+  regions:
+  - mall01
+  - mall02
+```
