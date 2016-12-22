@@ -37,7 +37,7 @@ Stop reselling this region, this will put the region back into Sold mode (if no 
 * areashop.stopresell (true) - Only regions you own
 * areashop.stopresellall (op) - All regions
 
-#### `/as info <all, rented, forrent, sold, forsale, player <playername>, region <regionname>, nogroup>`
+#### `/as info <all, rented, forrent, sold, forsale, reselling, player <playername>, region <regionname>, nogroup>`
 Display information about regions (which are rented, which regions a player has, etcetera).
 * areashop.info (true)
 
