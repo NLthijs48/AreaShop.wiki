@@ -1,9 +1,12 @@
+## Structure
 The config system supports global, group and individual settings. The `config.yml` file only contains global settings and profiles, these profiles can be assigned with the inheritance system. The `default.yml` file contains all settings that can be changed globally, in a group or in a individual region and will change properties of all regions. When you create a group with the build-in commands a `groups.yml` file will appear, this contains the created groups. Settings specified in a group of the `groups.yml` file will affect all regions that are added to that group. Each region has its own file inside the `/regions` folder located inside the AreaShop folder, this file contains the individual region information and settings.
 
-When checking a setting, for example the price of a region, AreaShop first checks if it has been set in the region file, if it finds the setting there then it will use that one. If it does not find the setting there then it checks all groups assigned to the region for the setting (the one with highest priority will apply, or otherwise the first one with the setting). If it still did not find the setting it gets it from `default.yml`. 
+## Example
+The image below shows what happens when AreaShop for example wants to know the price (or any other setting as listed in default.yml) of House-1.
 
-All settings in `default.yml` can be used in group files and region files, just add them to the file. If you would for example want to set the price for a group with buy regions you add the setting `price` inside the section `buy` (see the layout of the `groups.yml` file below).
+![Getting a region setting](https://cloud.githubusercontent.com/assets/6951068/22865433/d9857588-f164-11e6-81f7-727ec1baff4e.png)
 
+## Files and their contents
 ### [config.yml](https://github.com/NLthijs48/AreaShop/blob/master/AreaShop/src/main/resources/config.yml)
 Global settings that change the way the plugin functions or looks.
 
@@ -26,6 +29,8 @@ houses:
   general:
     # Add settings from general section in default.yml here
   rent:
+    price: 500
+    duration: 5 days
     # Add settings from rent section in default.yml here
   buy:
     # Add settings from buy section in default.yml here
@@ -39,7 +44,7 @@ plots:
 ```
 
 ### \<region\>.yml Example
-Stores region information and settings. Not all parts of this will be present, for example the `teleportLocation` section will only show up if you set the teleportlocation of this region by `/as settp`. The region file will have the name of the WorldGuard region with `.yml` behind it (totally lowercase).
+Stores region information and settings. All settings of default.yml can also be put in here to only apply to this region. Also stores information about the region itself, like the world or the attached signs. Below is an example with a bunch of data that could be stored here. The region file will have the name of the WorldGuard region with `.yml` behind it (totally lowercase).
 
 ```yaml
 general:
@@ -73,8 +78,8 @@ rent:
   ## Add settings from the 'rent' section of default.yml at this level (below 'rent')
 ```
 
-### Variables for the config.yml settings
-The following variables can be used in all `<something>Profile` settings. If a value for a variable does not exist for the current region state (for example the %player% when a region is not sold/rented), then the variable will not get replaced.
+## Variables for the config.yml settings
+The following variables can be used in all `<something>Profile` settings. If a value for a variable does not exist for the current region state (for example the %player% when a region is not sold/rented), then the variable will not get replaced. Check an always up-to-date list by opening the config.yml in the repository.
 
 Variable  | Description
 --------- | -----------
