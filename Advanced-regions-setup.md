@@ -71,8 +71,6 @@ survival-shops:
   - shop-006
   - shop-007
 ```
-If you want to have a special sign display for this group of regions, you could create a new `signProfile` in `config.yml` (in section `signProfiles`copy the default one, change the name, change the layout) and then assign it within the `groups.yml` file to a group.
-
 Now save your edited config files and use `/as reload` to use them in AreaShop, did you change something ingame? Then save a backup of your `groups.yml` file because otherwise it will be overwritten. Changes should be visible ingame immediately.
 
 ## Next steps
@@ -82,6 +80,6 @@ Things that you might want to do next:
 * [Change the language of the plugin or edit the messages](https://github.com/NLthijs48/AreaShop/wiki/Language-support).
 * [Setup saving and restoring of all blocks in the region](https://github.com/NLthijs48/AreaShop/wiki/Region-blocks-save-restore).
 * [Setup how many regions each player can buy/rent](https://github.com/NLthijs48/AreaShop/wiki/Limitgroups-information-and-examples).
-* Change the WorldGuard region flags to exactly what you want: Change the `flagProfiles` section in the `config.yml` file.
-* [Ask a support question](https://github.com/NLthijs48/AreaShop/issues/new?body=Indicate%20the%20steps%20you%20did%20while%20encountering%20the%20problem,%20the%20expected%20outcome,%20and%20the%20actual%20outcome.%20Provide%20links%20to%20your%20config.yml,%20default.yml%20and%20groups.yml%20files%20(use%20pastebin.com%20or%20similar).%20Also%20provide%20a%20full%20startup%20log%20of%20your%20server%20(this%20indicates%20the%20plugin%20versions%20used).&labels=Support).
+* Change the WorldGuard region flags to exactly what you want: Change the `flagProfile` section in the `default.yml` file.
+* [Ask a support question](https://github.com/NLthijs48/AreaShop/issues/new).
 * [Review AreaShop on Spigot resources :+1:](https://www.spigotmc.org/resources/areashop.2991/)
