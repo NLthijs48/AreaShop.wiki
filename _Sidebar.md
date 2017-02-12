@@ -25,6 +25,5 @@
 #### Connections:
 * [AreaShop in Spigot Resources](http://www.spigotmc.org/resources/areashop.2991/)
 * [AreaShop on BukkitDev](http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/)
-* [Dev builds on Jenkins](http://jenkins.wiefferink.me/job/AreaShop/)
 
 ![AreaShop logo](https://cloud.githubusercontent.com/assets/6951068/9451989/34a8e248-4ab2-11e5-9b77-18e9b39e54d8.png)
