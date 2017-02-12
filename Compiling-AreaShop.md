@@ -1,4 +1,4 @@
-AreaShop is a Maven project with a couple of modules (these modules are to support multiple versions of the dependencies). If you are familiar with Maven then you should be able to build AreaShop easily.
+AreaShop is a Maven project with a couple of modules (these modules are to support multiple versions of the dependencies).
 
 ## Compile using Intellij IDEA
 1. Startup Intellij IDEA
@@ -18,10 +18,17 @@ AreaShop is a Maven project with a couple of modules (these modules are to suppo
 1. Now click the green play button in the top right corner.
   * If you get an error like `Project SDK is not specified` fix this by clicking the `Configure` link it shows and select your Java SDK (you might need to click the `new` button and select the JDK you have installed, on Windows this would be located at `C:/Program Files/Java/jdk<version>` or `C:/Program Files (x86)/Java/jdk<version>`)
 1. It is now building AreaShop, which will (especially the first time) take a while.
-1. If it shows a `BUILD SUCCESS` in the end it has worked, and the jar of AreaShop can be found in the `/AreaShop/target` folder of your project. If you encounter problems, try googling them first and if that does not work [create an issue](https://github.com/NLthijs48/AreaShop/issues).
+1. If it shows a `BUILD SUCCESS` in the end it has worked, and the jar of AreaShop can be found in the `AreaShop/target/` folder of your project. If you encounter problems, try googling them first and if that does not work [create an issue](https://github.com/NLthijs48/AreaShop/issues).
+
+## Compile using the command line
+1. Navigate to the directory you want the project in: `cd path/to/directory`.
+1. Clone the repository: `git clone https://github.com/NLthijs48/AreaShop.git`.
+1. Go to the cloned repository: `cd AreaShop`.
+1. Run a Maven build: `mvn install` (or `mvn package` if you don't want it in your local repository).
+1. The result can be found in `AreaShop/target/`.
 
 ## Build options
-There are a couple extra options you can use with the Maven command (add these options after the `install` command):
+There are a couple extra options you can use with the Maven build (add these options after the `install` command):
 * **Source:** generate a jar file that has the sources of the project, add `-Dsources`
 * **Javadoc:** generate javadocs to the given directory, add `-Djavadocs=path/to/target/folder`
 * **Build number:** add a suffix to the build number (used by the Jenkins build server), add `-Dbuild.number=abc`
