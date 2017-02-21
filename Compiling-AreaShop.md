@@ -24,6 +24,7 @@ AreaShop is a Maven project with a couple of modules (these modules are to suppo
 1. Navigate to the directory you want the project in: `cd path/to/directory`.
 1. Clone the repository: `git clone https://github.com/NLthijs48/AreaShop.git`.
 1. Go to the cloned repository: `cd AreaShop`.
+1. Make sure maven is installed (the `mvn` command is required), see [this guide](https://maven.apache.org/install.html).
 1. Run a Maven build: `mvn install` (or `mvn package` if you don't want it in your local repository).
 1. The result can be found in `AreaShop/target/`.
 
