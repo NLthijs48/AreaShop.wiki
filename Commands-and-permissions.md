@@ -51,6 +51,8 @@ Teleport to a region registered in AreaShop (safe teleport).
 * areashop.teleportsign (true) - To the sign of the region you own
 * areashop.teleportfriend (true) - To regions you are added as friend
 * areashop.teleportfriendsign (true) - To signs of regions you are added as friend
+* areashop.teleportavailable (true) - To all available regions
+* areashop.teleportavailablesign (true) - To signs of all available regions
 * areashop.teleportall (op) - All regions
 * areashop.teleportsignall (op) - To the sign of all regions
 
