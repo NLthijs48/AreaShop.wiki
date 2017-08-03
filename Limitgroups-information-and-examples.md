@@ -9,6 +9,27 @@ The general concept of the limitGroups section in the config:
 * When a player tries to rent/buy a region AreaShop will check if ALL limitgroups that are assigned to the player by a permission (areashop.limits.<limitgroup>), only if all limitgroups allow an extra region to be added then the transaction continues.
 * One important part: If a player has 2 limitgroups assigned to him that are limiting the same subset of regions (groups section is the same and worlds section is the same) then the highest limits are taken from the groups (if group1 has a higher `total` limit then it takes that, if group2 has a higher `rent` limit it takes that one with it). So if you give VIP's a certain group with higher limits then the permissions for default players do no interfere with that.
 
+## Rank based limits
+#### The setup we want to create
+* Rank `default` can buy 1 region
+* Rank `VIP` can buy 3 regions
+
+#### Setup of limit groups in the config.yml file
+```yaml
+limitGroups:
+  default:
+    total: 1
+    rents: 0
+    buys: 1
+  vip:
+    total: 3
+    rents: 0
+    buys: 3
+```
+
+#### Permissions setup
+Use your permissions plugin to give the `areashop.limits.vip` permission to the VIP rank. Everyone already has `areashop.limits.default`, which assigns that group.
+
 ## Multiworld setup
 #### The setup we want to achieve
 Creative world (called `creative_world`):
