@@ -12,6 +12,7 @@
 * [How do I let a player automatically teleport to a region after he bought/rented it?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-let-a-player-automatically-teleport-to-a-region-after-he-boughtrented-it)
 * [How do I add tax to a region?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-do-i-add-tax-to-a-buy-region)
 * [Why is my custom profile not working? (flagProfile, signProfile, etc.)](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#why-is-my-custom-profile-not-working-flagprofile-signprofile-etc)
+* [How can I use a price per square meter (m2) or per block (m3)?](https://github.com/NLthijs48/AreaShop/wiki/Frequently-Asked-Questions#how-can-i-use-a-price-per-square-meter-m2-or-per-block-m3)
 
 ***
 
