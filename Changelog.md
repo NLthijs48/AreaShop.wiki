@@ -1,3 +1,35 @@
+## AreaShop NEXT
+**Features:**
+* Add setting to disable cross-world teleports for the `/as tp` command: `teleportCrossWorld` in the `general` section of `default.yml`.
+* Add setting to disable cross-world teleports for the `/as find` command: `findCrossWorld` in the `general` section of `default.yml`.
+* Allow `price` and `moneyBack` values to be calculated dynamically:
+  * All region variables can be used: `price: "5*%width%*%depth%*%height%"` would be `$5` per cubic meter (block in the region).
+  * Full JavaScript expressions and code can be used, the last statement will be the resulting price.
+* `/as stack` now allows the usage of `#` to choose the position of the number in the region name.
+
+**Technical:**
+* Improved file loading mechanics
+* Moved the messaging library to its own project: [InteractiveMessenger](https://github.com/NLthijs48/InteractiveMessenger)
+  * Added a lot of automated tests to ensure all functionality keeps working
+  * Fixed bugs with formatting codes, line endings and hover messages
+  * All user input that is inserted into messages is now escaped properly (using variables does not break the message anyore)
+* Add [bStats.org](https://bstats.org/plugin/bukkit/AreaShop) analytics. Since mcstats.org is really unstable and offline half of the time I added bStats (which tracks the same information, plus the number of regions and their state), MCStats tracking will be removed in a future version.
+* Groups are never removed from `groups.yml` anymore, previously they were removed when they had zero regions, which wipe settings.
+* Github update checker has been added as replacement for the BukkitDev updater (it will never download anything, it just notifies about updates).
+* Only update WorldGuard region settings if they are different, this should prevent unnecessary saving by WorldGuard.
+* When new code is pushed to Github the translations on Transifex get updated automatically, so that translations can begin immediately.
+
+**Fixed:**
+* Prevent missing `schematicProfile` causing an exception.
+* Setting `schematicProfile` in a region file.
+* Players could resell their region with a negative price.
+* Using `landlordName` without `landlord` (UUID) setting works correctly now.
+* Using `/as addfriend` with a player that is online for the first time.
+* Removing the English time modifiers from the config.yml file would cause all tasks to be broken, because their schedule time is defined with strings like `1 minute`. The English modifiers from the config.yml inside the .jar file are always added now.
+* `/as setowner` for regions that are not yet rented has been fixed.
+
+***
+
 ## AreaShop V2.4.0
 * Change the `config.yml` and `default.yml` files to be easier to understand:
   * The profiles previously listed in the `config.yml` are now directly assigned to the profile settings in `default.yml`
