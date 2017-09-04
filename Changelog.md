@@ -171,12 +171,12 @@
 
 ***
 
-##AreaShop V2.1.3##
+## AreaShop V2.1.3
 * Splitted into 2 versions now, 1 for WorldGuard 5.9 and 1 for WorldGuard 6.x+ Use the correct version that matches the WorldGuard version you have installed.
 
 ***
 
-##AreaShop V2.1.2##
+## AreaShop V2.1.2
 * Fixed a bug with the `/as settp` command not accepting arguments, it would always try to find regions at your location instead of first checking if you give it a region name.
 * Fixed a bug with inactive player unrent/sell settings. If the `inactiveTimeUntilUnrent` or `inactiveTimeUntilSell` settings would be set to a value above 35000 it would cause an integer overflow, resulting in a 50% chance that all regions will be unrentend/sold (and if that does not happen it will still sell/unrent them too early).
 * Fixed a bug with periodic sign updating crashing when a region has 0 signs.
@@ -190,7 +190,7 @@
 ***
 
 
-##AreaShop V2.1.1##
+## AreaShop V2.1.1
 * Fixed a bug with setting the `owners` flag through the flagProfiles section. (previously it would split the list behind owners into different entries using ` ` as separator, but that should be `, ` this has been fixed now)
 * Fixed a bug that cause the "conversion to a new version of the file format starts, could take some time" message to always appear after reload/restart of the server. It would not actually do anything to the files, but would print the message.
 * Fixed the unnecessary saving of the groups.yml file, if loaded from disk it would automatically mark the file as changed, causing it to save at the next iteration of the save task.
@@ -199,7 +199,7 @@
 
 ***
 
-##AreaShop V2.1.0##
+## AreaShop V2.1.0
 #### Features added/changed
 * Changed the `/as info region` command to show more relevant information:
 ![New /as info layout](https://camo.githubusercontent.com/955823568bd47790d56f50ed0c24af8f65640356/687474703a2f2f6465762e62756b6b69742e6f72672f6d656469612f696d616765732f37392f3534372f53637265656e73686f745f312e706e67)
@@ -242,7 +242,7 @@
 
 ***
 
-##AreaShop V2.0.2##
+## AreaShop V2.0.2
 * Adds compatibility with WorldGuard 6, but does not work with WorldGuard 5 anymore
 * Fixes a bug with upgrading from a lower version. With V2.0.0 and V2.0.1 it could happen that the plugin does not update correctly from a lower version, the config.yml would not be moved to the `#old` folder preventing AreaShop to generate a new config. Then the plugin would load the old config and deny users to rent/buy regions because the limits are set incorrectly.
 * Fixes the incompatibility of UTF-8 characters with the language files, now characters like é, ê, etc. will show up correctly in-game.
@@ -250,7 +250,7 @@
 
 ***
 
-##AreaShop V2.0.1##
+## AreaShop V2.0.1
 * Moves setting to determine y location of teleport position to default.yml/groups/region files
 * Adds setting to specify if teleporting should be inside the region or not (default.yml/groups/region files)
 * Adds a setting to the config.yml to specify the maximum number of tries the safe teleport function can do (default 50000)
@@ -258,7 +258,7 @@
 
 ***
 
-##AreaShop V2.0.0##
+## AreaShop V2.0.0
 #### WARNING
 Before updating to this version of the plugin make a backup of all worlds that contain regions registered in this plugin!
 After updating from a previous version the old config.yml will be placed in the folder `#old` because the config changed 
