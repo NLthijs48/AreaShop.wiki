@@ -16,7 +16,7 @@
 
 ***
 
-#### How to disable the greeting messages that AreaShop regions have?
+### How to disable the greeting messages that AreaShop regions have?
 If you don't want the greetings then you can disable them like this: 
 
 1. Open the `default.yml` file that is inside the AreaShop folder
@@ -24,11 +24,11 @@ If you don't want the greetings then you can disable them like this:
 1. Change each line that starts with `greeting:` to this: `greeting: ''`
 1. Save the file, then use `/as reload` or restart your server.
 
-#### Why can't the buyer/renter of the region build inside of it?
+### Why can't the buyer/renter of the region build inside of it?
 You probably have more regions at the same spot as the region you use for AreaShop, this prevents the members/owners of the region from building inside of it. You can set the priority of other regions to something lower than 0 with `/region setpriority <region> <number>`, if that is not an option you can set the priority of the AreaShop regions to something higher.
 You should also remove the `block-break`, `block-place` and `build` flags from the `__global__` region (set `passthrough` to `deny` instead) and also remove them from big surrounding regions (the flags are useless there, regions are protected from block break/place by default!).
 
-#### How can I set the buyer/renter as owner of a region instead of member?
+### How can I set the buyer/renter as owner of a region instead of member?
 *Quick answer:* Replace `members:` in the `flagProfiles` section of the config.yml file to `owners:` and then use `/as reload`. 
 
 You can completely customize which WorldGuard flags AreaShop should set for regions, including how it should add the renter/buyer, and friends. The `flagProfiles` section in the config.yml file contains all options for WorldGuard flags. Currently there are 5 states a region can be in (forrent, rented, forsale, sold, resale), for each of these you can set the flags that you want.
@@ -39,10 +39,10 @@ You can completely customize which WorldGuard flags AreaShop should set for regi
 * The `owners` and `members` flag take UUIDs as arguments, but also accept names (`n:<name>`), and permission groups (`g:<group>`).
 * Use `''` as value of a flag to reset it.
 
-#### How to setup different limits for different players groups and worlds? (how many regions each player can buy)
+### How to setup different limits for different players groups and worlds? (how many regions each player can buy)
 First of all read the text above the `limitGroups` config section inside the `config.yml` file, that is the basic information you need. An advanced example about most aspects of the limitGroups section can be found here: [advanced limitgroups setup examples](http://dev.bukkit.org/bukkit-plugins/regionbuyandrent/pages/advanced-limit-groups-setup-example/). 
 
-#### What happens when a player changes his name?
+### What happens when a player changes his name?
 **General notes:**
 * If you have your server in offline mode (and are not using the `bungeecord: true` setting for when you have a BungeeCord network) then a player will lose his bought regions anyway because the UUID's returned by Bukkit/Spigot will change anyway.
 * Even when the sign and/or greeting is showing an old name, the correct player will still be paying for the region. That is because AreaShop uses UUID's and that ensures the correct player is accounted for, the old names on signs/greetings is simply because those did not get updated yet (starting from AreaShop V2.1.5 they automatically update).
@@ -56,7 +56,7 @@ First of all read the text above the `limitGroups` config section inside the `co
 * If you use AreaShop V2.1.0 or higher in combination with WorldGuard 6.0 or higher then the user should be able to use his regions as normal directly after his name change (after re-logging with the new name of course), but the old name is still displayed on the signs and in the greeting message (manually update with `/as updaterents` and `/as updatebuys`, or simply update to the latest AreaShop to automate it)
 * If you use a version of AreaShop between V1.3.0 and V2.1.0 or WorldGuard 5.9, then the AreaShop region of the player that changed his name will need to be updated first before he can use it again. You can do this by using `/as updaterents` and/or `/as updatebuys`. (WorldGuard 5.9 uses names as members/owners of regions, so AreaShop could not properly add a player, but could only update it after a player changed his name)
 
-#### How to prevent players from opening chests in regions that other players bought/rented?
+### How to prevent players from opening chests in regions that other players bought/rented?
 To prevent other players from opening and using chests in regions that are bought/rented you can add a line to the `flagProfiles` section in the config.yml file. The `flagProfiles` section describes which flags AreaShop should add to the WorldGuard region and which value they should have. To disable using chests you can add the following line: chest-access: `deny g:non_members`, that would disallow using chest for anyone that is not a member or owner of the region. The complete `flagProfiles` section in the config could look something like this after you added it:
 
 ```yaml
@@ -85,10 +85,10 @@ flagProfiles:
 ```
 The above assumes that you also want players unable to interact with chests if the region is not rented or bought. If you however want to allow raiding of abandoned regions you can change the chest-access lines of the `forrent` and `forsale` sections to the following: `chest-access: 'allow'`, which allows anyone to use the chests.
 
-#### How can I use items as currency to pay for regions of AreaShop?
+### How can I use items as currency to pay for regions of AreaShop?
 AreaShop supports all economy plugins that are supported by [Vault](http://dev.bukkit.org/bukkit-plugins/vault/), so if you want to use items as currency then you need an economy plugin that has that and also works with Vault. The [Gringotts economy](http://dev.bukkit.org/bukkit-plugins/gringotts/) should work for this purpose, this plugin has been successfully used by a couple AreaShop users. There might be other suitable plugins to do the same thing though.
 
-#### How do I require players to confirm that they want to rent/unrent/buy/sell their region?
+### How do I require players to confirm that they want to rent/unrent/buy/sell their region?
 Because clicking a sign to rent/unrent can be a bit too easy sometimes, you might want to have confirmation messages. You can add those by changing the `signProfiles` in the `config.yml` file to send a `/tellraw` message to the user instead of immediately buying/renting a region. This will mean that the player will first get a message in chat asking to confirm, and the player can click the confirm text of the message to perform the action.
 
 To get confirmation messages copy the signProfile below to your `config.yml` file, below the default one.
@@ -148,10 +148,10 @@ To switch to the signProfile with the confirmation messages you have to set the 
 
 To generate the correct `tellraw` messages with a site like [Tellraw Generator](http://www.minecraftjson.com/), or you could change the above messages to your liking.
 
-#### How can I set a delay for the teleporting commands (`/as tp`, `/as find`)?
+### How can I set a delay for the teleporting commands (`/as tp`, `/as find`)?
 You can use a plugin like [BoosCooldowns](http://dev.bukkit.org/bukkit-plugins/booscooldowns/) to set warmup and cooldows for commands. Check [Issue #60](https://github.com/NLthijs48/AreaShop/issues/60) for reasons I'm not implementing adding this to AreaShop itself.
 
-#### How can I let signs show the time left instead of the end time of a rental?
+### How can I let signs show the time left instead of the end time of a rental?
 In the `signProfiles` section of `config.yml` you can change the `%untilshort%` variable to a `%timeleft%` (you can find it in the `rented` sign state) variable to show the time that is left instead of the end time. This will help to prevent confusion because of time zones being different for the player and the server. 
 
 ### How do I let a player automatically teleport to a region after he bought/rented it?
