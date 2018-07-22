@@ -45,8 +45,8 @@ Display information about regions (which are rented, which regions a player has,
 Display a list of all your rent (which show the end time) and buy regions, and also the regions which you are added as friend (which show the owner). 
 * areashop.me (true)
 
-#### `/as tp <region>`
-Teleport to a region registered in AreaShop (safe teleport).
+#### `/as tp <region> [sign]`
+Teleport to a region registered in AreaShop (safe teleport). Add `sign` at the end to teleport to the first sign of the region.
 * areashop.teleport (true) - Only regions you own
 * areashop.teleportsign (true) - To the sign of the region you own
 * areashop.teleportfriend (true) - To regions you are added as friend
