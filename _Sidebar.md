@@ -18,6 +18,7 @@
 #### Development:
 * [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
 * [Compiling](https://github.com/NLthijs48/AreaShop/wiki/Compiling-AreaShop)
+* [Create an integration](https://github.com/NLthijs48/AreaShop/wiki/Create-an-integration)
 * [Modules/classes overview](https://github.com/NLthijs48/AreaShop/wiki/Modules,-packages-and-classes-overview)
 * [Javadocs](https://wiefferink.me/AreaShop/javadocs/)
 * [Development builds](http://jenkins.wiefferink.me/job/AreaShop/)
