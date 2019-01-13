@@ -16,7 +16,7 @@
 * [Request feature, report bug or ask support](https://github.com/NLthijs48/AreaShop/issues/new)
 
 #### Development:
-* [Changelog](https://github.com/NLthijs48/AreaShop/wiki/Changelog)
+* [Changelog](https://github.com/NLthijs48/AreaShop/blob/master/changelog.md)
 * [Compiling](https://github.com/NLthijs48/AreaShop/wiki/Compiling-AreaShop)
 * [Create an integration](https://github.com/NLthijs48/AreaShop/wiki/Create-an-integration)
 * [Modules/classes overview](https://github.com/NLthijs48/AreaShop/wiki/Modules,-packages-and-classes-overview)
